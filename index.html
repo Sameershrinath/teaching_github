@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Hello World</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div class="background-animation">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
+                <div class="shape shape-5"></div>
+            </div>
+        </div>
+        
+        <header class="header">
+            <nav class="navbar">
+                <div class="logo">
+                    <span class="logo-text">HelloWorld++</span>
+                </div>
+                <div class="theme-toggle">
+                    <button id="themeToggle" class="theme-btn">🌙</button>
+                </div>
+            </nav>
+        </header>
+
+        <main class="main-content">
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h1 class="main-title" id="mainTitle">
+                        <span class="title-word" data-text="Hello">Hello</span>
+                        <span class="title-word" data-text="World">World</span>
+                        <span class="exclamation">!</span>
+                    </h1>
+                    
+                    <p class="subtitle" id="subtitle">Welcome to the most advanced Hello World experience</p>
+                    
+                    <div class="interactive-controls">
+                        <button class="btn btn-primary" id="greetBtn">
+                            <span>Say Hello</span>
+                            <div class="btn-ripple"></div>
+                        </button>
+                        
+                        <button class="btn btn-secondary" id="animateBtn">
+                            <span>Animate Text</span>
+                            <div class="btn-ripple"></div>
+                        </button>
+                        
+                        <button class="btn btn-tertiary" id="surpriseBtn">
+                            <span>Surprise Me!</span>
+                            <div class="btn-ripple"></div>
+                        </button>
+                    </div>
+                    
+                    <div class="language-selector">
+                        <label for="languageSelect">Choose Language:</label>
+                        <select id="languageSelect" class="language-dropdown">
+                            <option value="en">English</option>
+                            <option value="es">Español</option>
+                            <option value="fr">Français</option>
+                            <option value="de">Deutsch</option>
+                            <option value="ja">日本語</option>
+                            <option value="zh">中文</option>
+                            <option value="ar">العربية</option>
+                            <option value="ru">Русский</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="stats-container">
+                    <div class="stat-item">
+                        <div class="stat-number" id="clickCounter">0</div>
+                        <div class="stat-label">Clicks</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="timeDisplay">00:00</div>
+                        <div class="stat-label">Time on Page</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number" id="greetCounter">0</div>
+                        <div class="stat-label">Greetings</div>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="features-section">
+                <h2 class="section-title">Interactive Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card" data-feature="animations">
+                        <div class="feature-icon">🎨</div>
+                        <h3>Smooth Animations</h3>
+                        <p>CSS3 transitions and JavaScript animations</p>
+                    </div>
+                    
+                    <div class="feature-card" data-feature="multilingual">
+                        <div class="feature-icon">🌍</div>
+                        <h3>Multi-language</h3>
+                        <p>Greetings in 8 different languages</p>
+                    </div>
+                    
+                    <div class="feature-card" data-feature="interactive">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Interactive Elements</h3>
+                        <p>Click, hover, and dynamic responses</p>
+                    </div>
+                    
+                    <div class="feature-card" data-feature="responsive">
+                        <div class="feature-icon">📱</div>
+                        <h3>Responsive Design</h3>
+                        <p>Works perfectly on all devices</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        
+        <div class="notification" id="notification">
+            <span class="notification-text"></span>
+            <button class="notification-close">&times;</button>
+        </div>
+        
+        <div class="particle-container" id="particleContainer"></div>
+        
+        <footer class="footer">
+            <p>&copy; 2024 Advanced Hello World. Made with ❤️ and lots of ☕</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
